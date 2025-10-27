@@ -12,13 +12,36 @@ img{
 }
 #diapo{
     width: 90vw;
-    transition: all .5s;
+    overflow: hidden;
+    position: relative;
+}
+#dessus{
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 2;
+}
+#titreDessus{
+    position: absolute;
+    z-index:3;
+    top:1rem;
+    left:1rem;
+
+}
+#titreDessous{
+    position: absolute;
+    z-index:1;
+    top:1rem;
+    left:1rem;
+}
+.transi{
+    transition: all .5s ;
 }
 .moveleft{
-    transform: translateX(-100vw);
+    transform: translateX(-100%);
 }
 .moveright{
-    transform: translateX(100vw);;
+    transform: translateX(100%);
 }
 .playPauseBtn{
     color: blue;

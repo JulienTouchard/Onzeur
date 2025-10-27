@@ -10,7 +10,7 @@ const initControls = () => {
     backwardBtn.classList.add("fa-solid", "fa-backward-step", "playPauseBtn")
     controls.append(backwardBtn);
     backwardBtn.addEventListener("click", () => {
-        nextTrack(catalogue[currentTrack].audio);
+        nextTrack();
         statePlayBtn();
     })
     const playPauseBtn = document.createElement("i");
@@ -25,7 +25,7 @@ const initControls = () => {
     forwardBtn.classList.add("fa-solid", "fa-forward-step", "playPauseBtn")
     controls.append(forwardBtn);
     forwardBtn.addEventListener("click", () => {
-        nextTrack(catalogue[currentTrack].audio);
+        nextTrack();
         statePlayBtn();
     })
 }
